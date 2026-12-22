@@ -51,7 +51,7 @@ const TEACHER_SIGNS = {};
 const PRINCIPAL_SIGN = "";
 
 // ওয়েবসাইটের ঠিকানা — মার্কশিটের QR কোড এই লিংকে গিয়ে আসল ফলাফল দেখাবে
-const SITE_URL = "https://khairulofficial2026.github.io/sotota-precadet-result";
+const SITE_URL = "https://sototaprecadet.vercel.app";
 
 // রোলকে কত ঘরের করবেন: 0 = যেমন আছে (…1205), 2 = দুই ঘর (…12005), 3 = তিন ঘর (…120005)
 const SERIAL_ROLL_DIGITS = 0;
