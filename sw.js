@@ -1,10 +1,6 @@
-const C='sotota-v2';
-self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','config.js','script.js','style.css','logo.png','manifest.json'])));self.skipWaiting()});
-self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
+const C='sotota-v3';
+self.addEventListener('install',e=>self.skipWaiting());
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{
- if(e.request.url.includes('docs.google.com')){
-  e.respondWith(fetch(e.request).then(r=>{const cl=r.clone();caches.open(C).then(c=>c.put(e.request,cl));return r}).catch(()=>caches.match(e.request)));
- }else{
-  e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
- }
+ e.respondWith(fetch(e.request).then(r=>{const cl=r.clone();caches.open(C).then(c=>c.put(e.request,cl));return r}).catch(()=>caches.match(e.request)));
 });
