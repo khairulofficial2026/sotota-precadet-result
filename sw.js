@@ -1,4 +1,4 @@
-const C='sotota-v1';
+const C='sotota-v2';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','config.js','script.js','style.css','logo.png','manifest.json'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 self.addEventListener('fetch',e=>{
