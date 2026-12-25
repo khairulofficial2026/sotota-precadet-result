@@ -48,7 +48,7 @@ const SERIAL_CODES = {
 // নতুন স্বাক্ষর যোগ করতে: সাদা ব্যাকগ্রাউন্ড ছাড়া PNG ফাইল রেখে এখানে এক লাইন লিখুন, যেমন "থ্রি": "sign-teacher-3.png"
 // ================================
 const TEACHER_SIGNS = {};
-const PRINCIPAL_SIGN = "";
+const PRINCIPAL_SIGN = "sign-principal.png";
 
 // ওয়েবসাইটের ঠিকানা — মার্কশিটের QR কোড এই লিংকে গিয়ে আসল ফলাফল দেখাবে
 const SITE_URL = "https://sototaprecadet.vercel.app";
@@ -219,6 +219,6 @@ const ROUTINE_INFO = {
 const USE_BENGALI_NUMBERS = true;
 const BENGALI_NUMBER_FONT = "hind-siliguri"; // এখন সব ফন্টই SolaimanLipi, এটা বদলানোর দরকার নেই
 const TEACHER_SIGN_HEIGHT   = 15;  // শ্রেণি শিক্ষকের স্বাক্ষর
-const PRINCIPAL_SIGN_HEIGHT = 17;  // অধ্যক্ষের স্বাক্ষর
+const PRINCIPAL_SIGN_HEIGHT = 44;  // অধ্যক্ষের স্বাক্ষর
 const QR_CODE_SIZE          = 35;  // QR কোড
 const SERIAL_CODES_SIZE  =14;
